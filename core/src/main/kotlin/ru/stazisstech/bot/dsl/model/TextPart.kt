@@ -1,4 +1,4 @@
-package ru.staziss_tech.bot.dsl.model
+package ru.stazisstech.bot.dsl.model
 
 sealed interface TextPart {
     data class Text(val value: String) : TextPart

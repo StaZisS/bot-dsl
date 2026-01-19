@@ -1,6 +1,10 @@
-package ru.staziss_tech.bot.dsl.builder
+package ru.stazisstech.bot.dsl.builder
 
-import ru.staziss_tech.bot.dsl.model.*
+import ru.stazisstech.bot.dsl.model.Button
+import ru.stazisstech.bot.dsl.model.ButtonLayout
+import ru.stazisstech.bot.dsl.model.ButtonRow
+import ru.stazisstech.bot.dsl.model.ButtonStyle
+import ru.stazisstech.bot.dsl.model.LayoutType
 
 @BotDslMarker
 class ButtonLayoutBuilder(private val type: LayoutType) {

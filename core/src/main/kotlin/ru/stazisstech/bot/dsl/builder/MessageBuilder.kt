@@ -1,6 +1,11 @@
-package ru.staziss_tech.bot.dsl.builder
+package ru.stazisstech.bot.dsl.builder
 
-import ru.staziss_tech.bot.dsl.model.*
+import ru.stazisstech.bot.dsl.model.Attachment
+import ru.stazisstech.bot.dsl.model.AttachmentSource
+import ru.stazisstech.bot.dsl.model.ButtonLayout
+import ru.stazisstech.bot.dsl.model.LayoutType
+import ru.stazisstech.bot.dsl.model.Message
+import ru.stazisstech.bot.dsl.model.MessageContent
 
 @BotDslMarker
 open class MessageBuilder {

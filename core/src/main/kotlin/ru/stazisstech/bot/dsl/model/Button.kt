@@ -1,4 +1,4 @@
-package ru.staziss_tech.bot.dsl.model
+package ru.stazisstech.bot.dsl.model
 
 sealed interface Button {
     val label: String

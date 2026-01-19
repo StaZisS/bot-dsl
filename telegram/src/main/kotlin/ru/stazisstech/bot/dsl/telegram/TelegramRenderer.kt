@@ -1,16 +1,16 @@
-package ru.staziss_tech.bot.dsl.telegram
+package ru.stazisstech.bot.dsl.telegram
 
-import ru.staziss_tech.bot.dsl.model.Attachment
-import ru.staziss_tech.bot.dsl.model.AttachmentSource
-import ru.staziss_tech.bot.dsl.model.Button
-import ru.staziss_tech.bot.dsl.model.ButtonLayout
-import ru.staziss_tech.bot.dsl.model.LayoutType
-import ru.staziss_tech.bot.dsl.model.Message
-import ru.staziss_tech.bot.dsl.model.MessageContent
-import ru.staziss_tech.bot.dsl.model.TextPart
-import ru.staziss_tech.bot.dsl.render.MessageRenderer
-import ru.staziss_tech.bot.dsl.render.PlatformConstraints
-import ru.staziss_tech.bot.dsl.render.TextFormatFeature
+import ru.stazisstech.bot.dsl.model.Attachment
+import ru.stazisstech.bot.dsl.model.AttachmentSource
+import ru.stazisstech.bot.dsl.model.Button
+import ru.stazisstech.bot.dsl.model.ButtonLayout
+import ru.stazisstech.bot.dsl.model.LayoutType
+import ru.stazisstech.bot.dsl.model.Message
+import ru.stazisstech.bot.dsl.model.MessageContent
+import ru.stazisstech.bot.dsl.model.TextPart
+import ru.stazisstech.bot.dsl.render.MessageRenderer
+import ru.stazisstech.bot.dsl.render.PlatformConstraints
+import ru.stazisstech.bot.dsl.render.TextFormatFeature
 
 class TelegramRenderer : MessageRenderer<TelegramMessage> {
 

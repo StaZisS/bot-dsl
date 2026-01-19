@@ -1,5 +1,5 @@
 @file:Suppress("unused")
-package ru.staziss_tech.bot.dsl.telegram
+package ru.stazisstech.bot.dsl.telegram
 
 import com.github.kotlintelegrambot.entities.ParseMode
 

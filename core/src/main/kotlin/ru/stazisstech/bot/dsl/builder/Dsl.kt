@@ -1,6 +1,6 @@
-package ru.staziss_tech.bot.dsl.builder
+package ru.stazisstech.bot.dsl.builder
 
-import ru.staziss_tech.bot.dsl.model.Message
+import ru.stazisstech.bot.dsl.model.Message
 
 @DslMarker
 annotation class BotDslMarker

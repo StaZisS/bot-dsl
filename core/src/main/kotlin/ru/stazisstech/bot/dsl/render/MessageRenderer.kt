@@ -1,6 +1,6 @@
-package ru.staziss_tech.bot.dsl.render
+package ru.stazisstech.bot.dsl.render
 
-import ru.staziss_tech.bot.dsl.model.Message
+import ru.stazisstech.bot.dsl.model.Message
 
 interface MessageRenderer<T> {
     fun render(message: Message): T

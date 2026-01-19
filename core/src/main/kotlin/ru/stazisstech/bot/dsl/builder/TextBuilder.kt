@@ -1,6 +1,6 @@
-package ru.staziss_tech.bot.dsl.builder
+package ru.stazisstech.bot.dsl.builder
 
-import ru.staziss_tech.bot.dsl.model.TextPart
+import ru.stazisstech.bot.dsl.model.TextPart
 
 @BotDslMarker
 class TextBuilder {
