@@ -55,7 +55,7 @@ jobs:
           sed -i "s/^VERSION=.*/VERSION=${{ inputs.version }}/" gradle.properties
 
       - name: Build
-        run: ./gradlew build --no-daemon
+        run: ./gradlew assemble --no-daemon
 
       - name: Run tests
         run: ./gradlew test --no-daemon

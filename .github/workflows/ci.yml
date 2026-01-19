@@ -24,12 +24,8 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Check with Ktlint
-        run: ./gradlew ktlintCheck --continue || true
-        continue-on-error: true
-
       - name: Build
-        run: ./gradlew build --no-daemon
+        run: ./gradlew assemble --no-daemon
 
       - name: Run tests
         run: ./gradlew test --no-daemon

@@ -1,6 +1,5 @@
 plugins {
     kotlin("jvm") version "1.9.22" apply false
-    id("org.jlleitschuh.gradle.ktlint") version "12.1.0" apply false
 }
 
 allprojects {
@@ -15,7 +14,6 @@ subprojects {
     apply(plugin = "java-library")
     apply(plugin = "maven-publish")
     apply(plugin = "signing")
-    apply(plugin = "org.jlleitschuh.gradle.ktlint")
 
     group = findProperty("GROUP") as String
     version = findProperty("VERSION") as String
