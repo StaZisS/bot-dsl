@@ -75,7 +75,6 @@ subprojects {
         }
 
         repositories {
-            // GitHub Packages
             maven {
                 name = "GitHubPackages"
                 url = uri("https://maven.pkg.github.com/StaZisS/bot-dsl")
@@ -85,7 +84,6 @@ subprojects {
                 }
             }
 
-            // Local Maven for testing
             maven {
                 name = "local"
                 url = uri(rootProject.layout.buildDirectory.dir("local-repo"))
@@ -93,7 +91,6 @@ subprojects {
         }
     }
 
-    // Signing is optional for GitHub Packages
     configure<SigningExtension> {
         setRequired { false }
     }
